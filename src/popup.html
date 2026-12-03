@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title data-i18n="name">FolioSnip</title>
+<link rel="icon" href="../icons/icon-32.png">
+<link rel="stylesheet" href="style.css">
+<body class="popup">
+  <h1><img src="../icons/page-mark.svg" width="26" height="26" alt=""><span data-i18n="name">FolioSnip</span></h1>
+  <button data-mode="visible" data-i18n="visible">Capture visible area</button>
+  <button data-mode="full" data-i18n="full">Capture full page</button>
+  <button data-mode="region" data-i18n="region">Capture a region</button>
+  <button data-mode="markdown" data-i18n="extract">Extract Markdown</button>
+  <button data-mode="selection" hidden data-i18n="selection">Extract selection</button>
+  <button id="cancel" hidden data-i18n="cancelFull">Cancel full-page capture</button>
+  <p id="status" role="status"></p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

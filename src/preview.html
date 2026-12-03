@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="previewTitle">Export preview · FolioSnip</title>
+<link rel="icon" href="../icons/icon-32.png">
+<link rel="stylesheet" href="style.css">
+<body class="preview">
+  <header>
+    <h1 id="title" data-i18n="preview">Export preview</h1>
+    <div class="actions" hidden>
+      <button id="edit" hidden data-i18n="edit">Annotate</button>
+      <button id="png" class="primary" disabled data-i18n="png">Download PNG</button>
+      <button id="pdf" disabled data-i18n="pdf">Export PDF</button>
+      <button id="markdown" class="primary" hidden data-i18n="md">Download Markdown</button>
+      <button id="archive" hidden data-i18n="zip">Download offline ZIP</button>
+      <button id="copy" data-i18n="copyImage">Copy image</button>
+    </div>
+    <div id="tools" role="group" aria-label="Screenshot annotation tools" data-i18n-aria-label="toolbar" hidden>
+      <div class="tool-group" role="group" aria-label="Drawing tools" data-i18n-aria-label="drawTools">
+        <button data-tool="select" data-icon="select" aria-label="Select" data-i18n-aria-label="selectTool" title="Select" data-i18n-title="selectTool"></button>
+        <div class="tool-split" role="group" aria-label="Shape outlines" data-i18n-aria-label="outline" data-group="outline"></div>
+        <div class="tool-split" role="group" aria-label="Filled shapes" data-i18n-aria-label="solid" data-group="solid"></div>
+        <div class="tool-split" role="group" aria-label="Lines" data-i18n-aria-label="lines" data-group="lines"></div>
+        <button data-tool="text" data-icon="text" aria-label="Text" data-i18n-aria-label="textTool" title="Text" data-i18n-title="textTool"></button>
+        <details id="faces" name="annotation-tools" class="tool-picker">
+          <summary data-icon="sticker" aria-label="Kaomoji stickers" data-i18n-aria-label="stickers" title="Kaomoji stickers" data-i18n-title="stickers"></summary>
+          <div class="tool-choices face-menu">
+            <div id="face-list" role="group" aria-label="Choose a kaomoji" data-i18n-aria-label="chooseSticker"></div>
+            <form id="custom-face"><input aria-label="Custom kaomoji" data-i18n-aria-label="customSticker" placeholder="Custom kaomoji" data-i18n-placeholder="customSticker" maxlength="64" required><button data-i18n="useSticker">Use</button></form>
+          </div>
+        </details>
+        <div class="tool-split" role="group" aria-label="Pixelate" data-i18n-aria-label="mosaics" data-group="mosaics"></div>
+      </div>
+      <div class="tool-group">
+        <input id="ink" type="color" value="#e53935" title="Annotation color" data-i18n-title="color" aria-label="Annotation color" data-i18n-aria-label="color">
+        <details id="weight" name="annotation-tools" class="tool-picker"><summary></summary><div class="tool-choices"></div></details>
+      </div>
+      <div class="tool-group">
+        <button id="undo" data-icon="undo" aria-label="Undo" data-i18n-aria-label="undo" title="Undo (Ctrl / ⌘ + Z)" data-i18n-title="undoTip"></button>
+        <button id="apply" class="decision" aria-label="Apply annotations" data-i18n-aria-label="apply" title="Apply annotations" data-i18n-title="apply">✓</button>
+        <button id="discard" class="decision" aria-label="Discard changes" data-i18n-aria-label="discard" title="Discard changes" data-i18n-title="discard">✕</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <p id="status" role="status" data-i18n="reading">Reading page…</p>
+    <pre id="source" hidden aria-label="Markdown source" data-i18n-aria-label="markdownPreview"></pre>
+    <div id="stage" hidden>
+      <canvas id="capture" hidden aria-label="Screenshot preview" data-i18n-aria-label="canvasPreview"></canvas>
+      <canvas id="overlay" hidden aria-label="Annotation canvas" data-i18n-aria-label="overlay"></canvas>
+      <textarea id="annotation-text" rows="2" wrap="off" aria-label="Annotation text" data-i18n-aria-label="annotationText" hidden></textarea>
+    </div>
+  </main>
+  <script type="module" src="preview.js"></script>
+</body>
+</html>

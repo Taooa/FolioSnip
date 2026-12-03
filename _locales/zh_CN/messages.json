@@ -1,0 +1,401 @@
+{
+  "name": {
+    "message": "截页拾文 · FolioSnip"
+  },
+  "description": {
+    "message": "截取网页、导出 PNG 或 PDF，或下载正文 Markdown。"
+  },
+  "visible": {
+    "message": "截当前屏幕"
+  },
+  "full": {
+    "message": "截整个网页"
+  },
+  "region": {
+    "message": "截选定区域"
+  },
+  "extract": {
+    "message": "提取 Markdown"
+  },
+  "selection": {
+    "message": "提取选中内容"
+  },
+  "cancelFull": {
+    "message": "取消整页截图"
+  },
+  "previewTitle": {
+    "message": "导出预览 · 截页拾文 · FolioSnip"
+  },
+  "preview": {
+    "message": "导出预览"
+  },
+  "edit": {
+    "message": "标注截图"
+  },
+  "png": {
+    "message": "下载 PNG"
+  },
+  "pdf": {
+    "message": "导出 PDF"
+  },
+  "md": {
+    "message": "下载 Markdown"
+  },
+  "zip": {
+    "message": "下载离线包 ZIP"
+  },
+  "copyImage": {
+    "message": "复制图片"
+  },
+  "toolbar": {
+    "message": "截图标注工具"
+  },
+  "drawTools": {
+    "message": "绘图工具"
+  },
+  "selectTool": {
+    "message": "选择"
+  },
+  "outline": {
+    "message": "轮廓形状"
+  },
+  "solid": {
+    "message": "填充形状"
+  },
+  "lines": {
+    "message": "线条"
+  },
+  "textTool": {
+    "message": "文字"
+  },
+  "stickers": {
+    "message": "颜文字贴纸"
+  },
+  "chooseSticker": {
+    "message": "选择颜文字"
+  },
+  "customSticker": {
+    "message": "自定义颜文字"
+  },
+  "useSticker": {
+    "message": "使用"
+  },
+  "mosaics": {
+    "message": "马赛克"
+  },
+  "color": {
+    "message": "标注颜色"
+  },
+  "undo": {
+    "message": "撤销"
+  },
+  "undoTip": {
+    "message": "撤销（Ctrl / ⌘ + Z）"
+  },
+  "apply": {
+    "message": "确认标注"
+  },
+  "discard": {
+    "message": "取消标注"
+  },
+  "reading": {
+    "message": "正在读取网页…"
+  },
+  "markdownPreview": {
+    "message": "Markdown 源文预览"
+  },
+  "canvasPreview": {
+    "message": "网页截图预览"
+  },
+  "overlay": {
+    "message": "标注画布"
+  },
+  "annotationText": {
+    "message": "标注文字"
+  },
+  "rect": {
+    "message": "矩形"
+  },
+  "ellipse": {
+    "message": "椭圆"
+  },
+  "triangle": {
+    "message": "三角形"
+  },
+  "arrow": {
+    "message": "箭头"
+  },
+  "pen": {
+    "message": "画笔"
+  },
+  "brush": {
+    "message": "涂抹"
+  },
+  "box": {
+    "message": "框选"
+  },
+  "lineWidth": {
+    "message": "线宽"
+  },
+  "brushSize": {
+    "message": "笔刷直径"
+  },
+  "fontSize": {
+    "message": "字号"
+  },
+  "hintSelect": {
+    "message": "选中标注后可调整样式；拖动标注可移动，拖动形状四角可缩放。"
+  },
+  "hintRect": {
+    "message": "拖动绘制矩形，拖动四角调整大小。"
+  },
+  "hintEllipse": {
+    "message": "拖动绘制椭圆，拖动四角调整大小。"
+  },
+  "hintFillRect": {
+    "message": "拖动绘制矩形，以当前颜色填充；拖动四角调整大小。"
+  },
+  "hintFillEllipse": {
+    "message": "拖动绘制椭圆，以当前颜色填充；拖动四角调整大小。"
+  },
+  "hintArrow": {
+    "message": "从起点拖向箭头指向的位置。"
+  },
+  "hintPen": {
+    "message": "按住并拖动画笔。"
+  },
+  "hintText": {
+    "message": "点击截图输入文字，Enter 换行，Ctrl / ⌘ + Enter 完成文字。"
+  },
+  "hintTriangle": {
+    "message": "拖动绘制三角形，拖动四角调整大小。"
+  },
+  "hintFillTriangle": {
+    "message": "拖动绘制填充三角形，拖动四角调整大小。"
+  },
+  "hintBox": {
+    "message": "拖框覆盖需要打马赛克的区域。"
+  },
+  "hintBrush": {
+    "message": "单击涂一个圆点，按住左键拖动连续涂抹。每次松手记为一笔。"
+  },
+  "hintSticker": {
+    "message": "点击截图放置颜文字。用选择工具移动贴纸，或选中后调整字号。"
+  },
+  "noScrollRoot": {
+    "message": "无法读取网页的主滚动区域"
+  },
+  "nestedScroll": {
+    "message": "正文在页面内的独立区域滚动，整页截图无法覆盖该区域。可使用当前屏幕或选区截图"
+  },
+  "scrollInterrupted": {
+    "message": "网页已刷新或滚动已中断"
+  },
+  "regionHint": {
+    "message": "拖动选择截图区域 · Esc 取消"
+  },
+  "cancelled": {
+    "message": "已取消截图"
+  },
+  "tabChanged": {
+    "message": "原标签页已切换，截图已中止"
+  },
+  "pageLimit": {
+    "message": "网页超过 30,000 像素或 60 屏，无法完整截取"
+  },
+  "pixelLimit": {
+    "message": "整页截图像素过多，可降低网页缩放比例或截取选区"
+  },
+  "noDimensions": {
+    "message": "无法读取网页尺寸"
+  },
+  "pageChanged": {
+    "message": "原网页已刷新，截图已中止"
+  },
+  "scrollChanged": {
+    "message": "网页尺寸或滚动位置发生变化，无法完整拼接"
+  },
+  "screenLimit": {
+    "message": "网页超过整页截图的 60 屏上限"
+  },
+  "noSelection": {
+    "message": "当前选区没有可导出的内容，请在网页正文中重新选择"
+  },
+  "noContent": {
+    "message": "这个页面没有可导出的正文"
+  },
+  "totalImagesLimit": {
+    "message": "图片总量超过 64 MiB"
+  },
+  "unsupportedImage": {
+    "message": "响应不是支持的图片格式"
+  },
+  "singleImageLimit": {
+    "message": "单张图片超过 16 MiB"
+  },
+  "emptyImage": {
+    "message": "图片为空"
+  },
+  "imageTimeout": {
+    "message": "图片请求超时"
+  },
+  "imageNetwork": {
+    "message": "网络或跨域访问受限"
+  },
+  "articleFilename": {
+    "message": "正文.md"
+  },
+  "zipping": {
+    "message": "正在生成 ZIP…"
+  },
+  "pdfWidth": {
+    "message": "截图宽度不足以导出 PDF"
+  },
+  "pdfPageFailed": {
+    "message": "无法编码 PDF 页面"
+  },
+  "webpage": {
+    "message": "网页"
+  },
+  "capturing": {
+    "message": "正在截取整个网页"
+  },
+  "taskBusy": {
+    "message": "已有任务进行中"
+  },
+  "previewTimeout": {
+    "message": "预览页未响应"
+  },
+  "stitchLimit": {
+    "message": "截图尺寸超出拼接上限"
+  },
+  "zoomChanged": {
+    "message": "截图过程中页面缩放发生变化，请重试"
+  },
+  "pngFailed": {
+    "message": "无法编码 PNG"
+  },
+  "imageFailed": {
+    "message": "无法编码截图"
+  },
+  "popupClosed": {
+    "message": "操作已结束或弹窗已关闭"
+  },
+  "previewEnded": {
+    "message": "预览已结束。请从原网页重新打开插件。"
+  },
+  "restricted": {
+    "message": "浏览器限制了对此页面的访问，请在允许扩展访问的网页上使用"
+  },
+  "copyMarkdown": {
+    "message": "复制 Markdown"
+  },
+  "stitching": {
+    "message": "正在拼接截图…"
+  },
+  "fullWidth": {
+    "message": "已按当前可见宽度截取纵向整页"
+  },
+  "copiedMarkdown": {
+    "message": "Markdown 已复制"
+  },
+  "copiedImage": {
+    "message": "图片已复制"
+  },
+  "clipboardDenied": {
+    "message": "浏览器未允许写入剪贴板"
+  },
+  "sourceLabel": {
+    "message": "原文："
+  },
+  "lang": {
+    "message": "zh-CN"
+  },
+  "switchGroup": {
+    "message": "切换$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "labelValue": {
+    "message": "$arg1$：$arg2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "generating": {
+    "message": "正在生成 $arg1$…",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveFailed": {
+    "message": "离线包生成失败：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "复制失败：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "packing": {
+    "message": "正在打包图片 $arg1$ / $arg2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveReady": {
+    "message": "离线包已生成，包含 $arg1$ 张图片",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveMissed": {
+    "message": "；$arg1$ 张保留原链接（$arg2$）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "reasonCount": {
+    "message": "$arg1$ $arg2$ 张",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "listSeparator": {
+    "message": "，"
+  }
+}

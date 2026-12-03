@@ -1,0 +1,401 @@
+{
+  "name": {
+    "message": "FolioSnip"
+  },
+  "description": {
+    "message": "Capture and annotate webpages, export PNG or PDF, or save the page or selected text as Markdown."
+  },
+  "visible": {
+    "message": "Capture visible area"
+  },
+  "full": {
+    "message": "Capture full page"
+  },
+  "region": {
+    "message": "Capture a region"
+  },
+  "extract": {
+    "message": "Extract Markdown"
+  },
+  "selection": {
+    "message": "Extract selection"
+  },
+  "cancelFull": {
+    "message": "Cancel full-page capture"
+  },
+  "previewTitle": {
+    "message": "Export preview · FolioSnip"
+  },
+  "preview": {
+    "message": "Export preview"
+  },
+  "edit": {
+    "message": "Annotate"
+  },
+  "png": {
+    "message": "Download PNG"
+  },
+  "pdf": {
+    "message": "Export PDF"
+  },
+  "md": {
+    "message": "Download Markdown"
+  },
+  "zip": {
+    "message": "Download offline ZIP"
+  },
+  "copyImage": {
+    "message": "Copy image"
+  },
+  "toolbar": {
+    "message": "Screenshot annotation tools"
+  },
+  "drawTools": {
+    "message": "Drawing tools"
+  },
+  "selectTool": {
+    "message": "Select"
+  },
+  "outline": {
+    "message": "Shape outlines"
+  },
+  "solid": {
+    "message": "Filled shapes"
+  },
+  "lines": {
+    "message": "Lines"
+  },
+  "textTool": {
+    "message": "Text"
+  },
+  "stickers": {
+    "message": "Kaomoji stickers"
+  },
+  "chooseSticker": {
+    "message": "Choose a kaomoji"
+  },
+  "customSticker": {
+    "message": "Custom kaomoji"
+  },
+  "useSticker": {
+    "message": "Use"
+  },
+  "mosaics": {
+    "message": "Pixelate"
+  },
+  "color": {
+    "message": "Annotation color"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "undoTip": {
+    "message": "Undo (Ctrl / ⌘ + Z)"
+  },
+  "apply": {
+    "message": "Apply annotations"
+  },
+  "discard": {
+    "message": "Discard changes"
+  },
+  "reading": {
+    "message": "Reading page…"
+  },
+  "markdownPreview": {
+    "message": "Markdown source"
+  },
+  "canvasPreview": {
+    "message": "Screenshot preview"
+  },
+  "overlay": {
+    "message": "Annotation canvas"
+  },
+  "annotationText": {
+    "message": "Annotation text"
+  },
+  "rect": {
+    "message": "Rectangle"
+  },
+  "ellipse": {
+    "message": "Ellipse"
+  },
+  "triangle": {
+    "message": "Triangle"
+  },
+  "arrow": {
+    "message": "Arrow"
+  },
+  "pen": {
+    "message": "Pen"
+  },
+  "brush": {
+    "message": "Brush"
+  },
+  "box": {
+    "message": "Rectangle"
+  },
+  "lineWidth": {
+    "message": "Line width"
+  },
+  "brushSize": {
+    "message": "Brush diameter"
+  },
+  "fontSize": {
+    "message": "Font size"
+  },
+  "hintSelect": {
+    "message": "Select a mark to change its style. Drag it to move, or drag a shape’s corner to resize."
+  },
+  "hintRect": {
+    "message": "Drag to draw a rectangle. Drag a corner to resize it."
+  },
+  "hintEllipse": {
+    "message": "Drag to draw an ellipse. Drag a corner to resize it."
+  },
+  "hintFillRect": {
+    "message": "Drag to draw a filled rectangle. Drag a corner to resize it."
+  },
+  "hintFillEllipse": {
+    "message": "Drag to draw a filled ellipse. Drag a corner to resize it."
+  },
+  "hintArrow": {
+    "message": "Drag from the tail to the tip of the arrow."
+  },
+  "hintPen": {
+    "message": "Press and drag to draw."
+  },
+  "hintText": {
+    "message": "Click to add text. Enter inserts a line break; Ctrl / ⌘ + Enter finishes."
+  },
+  "hintTriangle": {
+    "message": "Drag to draw a triangle. Drag a corner to resize it."
+  },
+  "hintFillTriangle": {
+    "message": "Drag to draw a filled triangle. Drag a corner to resize it."
+  },
+  "hintBox": {
+    "message": "Drag a rectangle over the area to pixelate."
+  },
+  "hintBrush": {
+    "message": "Click to pixelate a dot, or drag to paint. Release to finish the stroke."
+  },
+  "hintSticker": {
+    "message": "Click to place the kaomoji. Select it to move it or change its size."
+  },
+  "noScrollRoot": {
+    "message": "Could not read the page’s main scrolling area."
+  },
+  "nestedScroll": {
+    "message": "The content scrolls inside a separate panel. Capture the visible area or a region instead."
+  },
+  "scrollInterrupted": {
+    "message": "The page was refreshed or scrolling was interrupted."
+  },
+  "regionHint": {
+    "message": "Drag to select a region · Esc to cancel"
+  },
+  "cancelled": {
+    "message": "Capture cancelled."
+  },
+  "tabChanged": {
+    "message": "Capture stopped because the active tab changed."
+  },
+  "pageLimit": {
+    "message": "This page exceeds the limit of 30,000 pixels or 60 screens."
+  },
+  "pixelLimit": {
+    "message": "The full-page image is too large. Zoom out or capture a region."
+  },
+  "noDimensions": {
+    "message": "Could not read the page dimensions."
+  },
+  "pageChanged": {
+    "message": "The page was refreshed. Capture stopped."
+  },
+  "scrollChanged": {
+    "message": "The page size or scroll position changed. The frames cannot be stitched together."
+  },
+  "screenLimit": {
+    "message": "The page exceeds the 60-screen capture limit."
+  },
+  "noSelection": {
+    "message": "No content to export. Select text in the main page and try again."
+  },
+  "noContent": {
+    "message": "No article content could be extracted from this page."
+  },
+  "totalImagesLimit": {
+    "message": "Images exceed the 64 MiB total limit"
+  },
+  "unsupportedImage": {
+    "message": "Unsupported image format"
+  },
+  "singleImageLimit": {
+    "message": "Image exceeds 16 MiB"
+  },
+  "emptyImage": {
+    "message": "Empty image"
+  },
+  "imageTimeout": {
+    "message": "Image request timed out"
+  },
+  "imageNetwork": {
+    "message": "Network or cross-origin access blocked"
+  },
+  "articleFilename": {
+    "message": "article.md"
+  },
+  "zipping": {
+    "message": "Creating ZIP…"
+  },
+  "pdfWidth": {
+    "message": "The screenshot is too narrow to export as PDF."
+  },
+  "pdfPageFailed": {
+    "message": "Could not encode the PDF page."
+  },
+  "webpage": {
+    "message": "Webpage"
+  },
+  "capturing": {
+    "message": "Capturing the full page…"
+  },
+  "taskBusy": {
+    "message": "Another task is already running."
+  },
+  "previewTimeout": {
+    "message": "The preview did not respond."
+  },
+  "stitchLimit": {
+    "message": "The screenshot is too large to stitch."
+  },
+  "zoomChanged": {
+    "message": "Page zoom changed during capture. Please try again."
+  },
+  "pngFailed": {
+    "message": "Could not encode the PNG."
+  },
+  "imageFailed": {
+    "message": "Could not encode the screenshot."
+  },
+  "popupClosed": {
+    "message": "The task ended or the popup was closed."
+  },
+  "previewEnded": {
+    "message": "This preview has ended. Reopen the extension from the original page."
+  },
+  "restricted": {
+    "message": "The browser restricts access to this page. Open a webpage where extensions are allowed."
+  },
+  "copyMarkdown": {
+    "message": "Copy Markdown"
+  },
+  "stitching": {
+    "message": "Stitching screenshot…"
+  },
+  "fullWidth": {
+    "message": "Full page captured at the visible width"
+  },
+  "copiedMarkdown": {
+    "message": "Markdown copied"
+  },
+  "copiedImage": {
+    "message": "Image copied"
+  },
+  "clipboardDenied": {
+    "message": "Clipboard access was denied."
+  },
+  "sourceLabel": {
+    "message": "Source: "
+  },
+  "lang": {
+    "message": "en"
+  },
+  "switchGroup": {
+    "message": "Choose a tool: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "labelValue": {
+    "message": "$arg1$: $arg2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "generating": {
+    "message": "Creating $arg1$…",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveFailed": {
+    "message": "Could not create the offline ZIP: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Copy failed: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "packing": {
+    "message": "Packing image $arg1$ of $arg2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveReady": {
+    "message": "Offline ZIP created. Images included: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveMissed": {
+    "message": ". Original links kept: $arg1$ ($arg2$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "reasonCount": {
+    "message": "$arg1$: $arg2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "listSeparator": {
+    "message": ", "
+  }
+}

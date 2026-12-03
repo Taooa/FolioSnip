@@ -1,0 +1,28 @@
+name: 问题反馈 / Bug report
+description: 报告可复现的问题 / Report something that did not work.
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: 插件与浏览器版本 / Extension and browser versions
+      placeholder: "例如：FolioSnip 1.0，Edge 版本号，Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤 / Steps to reproduce
+      description: 从哪个功能开始？ / Which action did you start with?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期和实际结果 / Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 公开示例或截图（可选） / Public example or screenshot (optional)
+      description: 请移除私人网址参数、账号信息和未遮挡的私人内容。 / Remove private URL parameters, account details and sensitive content.
